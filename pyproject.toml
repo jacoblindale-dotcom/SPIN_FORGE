@@ -1,0 +1,21 @@
+[project]
+name = "SpinForge"
+version = "1.0.0"
+description = "Reusable simulation core package, development version"
+authors = [
+    { name = "Jacob R. Lindale, Ph.D.", email = "jacob.lindale@tum.de" }
+]
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Automatically find all packages, including submodules like SpinForge.Reference
+packages = ["SpinForge", "SpinForge.Reference"]
+
+[tool.setuptools.package-data]
+# Include all .txt files in the Reference subpackage
+"SpinForge.Reference" = ["*.txt"]
+

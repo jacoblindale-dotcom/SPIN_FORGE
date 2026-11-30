@@ -1,0 +1,3 @@
+# spinforge
+
+A python toolkit for the design of magnetization transfer pulse sequence elements in magic angle spinning (MAS) solid-state NMR. This package was developed to address the poor agreement between simulation and experiment, which was found to require larger coil maps than was previously anticipated. To overcome the additional computational cost, spinforge was designed around the HADES optimization algorithm, which accelerates the optimization process by combining parameter mini-batching with stochastic gradient-free approach.
